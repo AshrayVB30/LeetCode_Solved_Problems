@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/AshrayVB30/LeetCode_Solved_Problems/tree/master/1202-smallest-string-with-swaps) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/AshrayVB30/LeetCode_Solved_Problems/tree/master/2255-count-prefixes-of-a-given-string) |
+| [2256-minimum-average-difference](https://github.com/AshrayVB30/LeetCode_Solved_Problems/tree/master/2256-minimum-average-difference) |
 ## String
 |  |
 | ------- |
@@ -56,4 +57,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AshrayVB30/LeetCode_Solved_Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/AshrayVB30/LeetCode_Solved_Problems/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
